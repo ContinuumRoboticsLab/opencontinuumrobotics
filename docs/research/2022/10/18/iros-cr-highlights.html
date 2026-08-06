@@ -1,14 +1,19 @@
+
+
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.26.2 by Michael Rose
-  Copyright 2013-2024 Michael Rose - mademistakes.com | @mmistakes
+  Minimal Mistakes Jekyll Theme 4.28.0 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
 
 <html lang="en-GB" class="no-js">
   <head>
-    <meta charset="utf-8">
+    
+<meta charset="utf-8">
+
 
 <!-- begin _includes/seo.html --><title>Continuum Robots @IROS22 -</title>
 <meta name="description" content="A curated list of continuum robotics research presented @IROS22.">
@@ -32,6 +37,9 @@
 
 
   <meta property="og:image" content="https://www.opencontinuumrobotics.com/assets/images/posts/research/iros_2022_teaser.jpg">
+  
+
+
 
 
 
@@ -64,7 +72,7 @@
   <link href="/feed.xml" type="application/atom+xml" rel="alternate" title=" Feed">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<script type="text/javascript">
+<script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
   
 </script>
@@ -97,8 +105,9 @@
 </script>
   </head>
 
-  <body class="layout--single">
-    <nav class="skip-links">
+  <body class="layout--single" dir="ltr">
+    
+<nav class="skip-links" aria-label="Skip links">
   <ul>
     <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
     <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
@@ -108,10 +117,11 @@
 
     
 
+
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
         
           <a class="site-logo" href="/"><img src="/assets/images/openCRProject_logo_header.png" alt=""></a>
         
@@ -157,10 +167,14 @@
 
 
 
+
+
 <div id="main" role="main">
   
+
   <div class="sidebar sticky">
   
+
 
 
 <div itemscope itemtype="https://schema.org/Person" class="h-card">
@@ -190,7 +204,7 @@
     <ul class="author__urls social-icons">
       
         <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
-          <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name" class="p-locality">University of Toronto, Canada</span>
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">University of Toronto, Canada</span>
         </li>
       
 
@@ -215,7 +229,7 @@
       
         <li>
           <a href="https://twitter.com/BurgnerKahrs" itemprop="sameAs" rel="nofollow noopener noreferrer me">
-            <i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i><span class="label">Twitter</span>
+            <i class="fab fa-fw fa-square-x-twitter" aria-hidden="true"></i><span class="label">Twitter</span>
           </a>
         </li>
       
@@ -278,11 +292,12 @@
 </div>
 
   
+  
   </div>
 
 
 
-  <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
     <meta itemprop="headline" content="Continuum Robots @IROS22">
     <meta itemprop="description" content="A curated list of continuum robotics research presented @IROS22.">
     <meta itemprop="datePublished" content="2022-10-18T00:00:00-04:00">
@@ -291,11 +306,12 @@
     <div class="page__inner-wrap">
       
         <header>
-          <h1 id="page-title" class="page__title" itemprop="headline">
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
             <a href="https://www.opencontinuumrobotics.com/research/2022/10/18/iros-cr-highlights.html" itemprop="url">Continuum Robots @IROS22
 </a>
           </h1>
           
+
 
   <p class="page__meta">
     
@@ -326,10 +342,10 @@
         </header>
       
 
-      <section class="page__content" itemprop="text">
+      <section class="page__content e-content" itemprop="text">
         
           <aside class="sidebar__right ">
-            <nav class="toc">
+            <nav class="toc" aria-label="Table of contents">
               <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
               <ul class="toc__menu"><li><a href="#design">Design</a><ul><li><a href="#multiple-curvatures-in-a-tendon-driven-continuum-robot-using-a-novel-magnetic-locking-mechanism">Multiple Curvatures in a Tendon-Driven Continuum Robot Using a Novel Magnetic Locking Mechanism</a></li><li><a href="#design-of-a-modular-continuum-robot-with-alterable-compliance-using-tubular-actuation">Design of a Modular Continuum Robot with Alterable Compliance Using Tubular-Actuation</a></li><li><a href="#a-geometric-design-approach-for-continuum-robots-by-piecewise-approximation-of-free-form-shapes">A Geometric Design Approach for Continuum Robots by Piecewise Approximation of Free-Form Shapes</a></li><li><a href="#design-teleoperation-control-and-experimental-validation-of-a-dexterous-robotic-flexible-endoscope-for-laparoscopic-surgery">Design, Teleoperation Control and Experimental Validation of a Dexterous Robotic Flexible Endoscope for Laparoscopic Surgery</a></li><li><a href="#a-miniature-continuum-robot-with-integrated-piezoelectric-beacon-transducers-and-its-ultrasonic-shape-detection-in-robot-assisted-minimally-invasive-surgeries">A Miniature Continuum Robot with Integrated Piezoelectric Beacon Transducers and Its Ultrasonic Shape Detection in Robot-Assisted Minimally Invasive Surgeries</a></li><li><a href="#development-of-a-6-dof-soft-robotic-manipulator-with-integrated-sensing-skin">Development of a 6 DOF Soft Robotic Manipulator with Integrated Sensing Skin</a></li><li><a href="#design-and-experimental-characterization-of-a-push-pull-flexible-rod-driven-soft-bodied-robot">Design and Experimental Characterization of a Push-Pull Flexible Rod-Driven Soft-Bodied Robot</a></li><li><a href="#shape-memory-polymer-variable-stiffness-magnetic-catheters-with-hybrid-stiffness-control">Shape Memory Polymer Variable Stiffness Magnetic Catheters with Hybrid Stiffness Control</a></li><li><a href="#prismatic-soft-actuator-augments-the-workspace-of-soft-continuum-robots">Prismatic Soft Actuator Augments the Workspace of Soft Continuum Robots</a></li></ul></li><li><a href="#modeling">Modeling</a><ul><li><a href="#towards-adaptive-continuous-control-of-soft-robotic-manipulator-using-reinforcement-learning">Towards Adaptive Continuous Control of Soft Robotic Manipulator Using Reinforcement Learning</a></li><li><a href="#physics-informed-recurrent-neural-networks-for-soft-pneumatic-actuators">Physics-Informed Recurrent Neural Networks for Soft Pneumatic Actuators</a></li><li><a href="#a-simulation-framework-for-magnetic-continuum-robots">A Simulation Framework for Magnetic Continuum Robots</a></li><li><a href="#towards-accurate-modeling-of-modular-soft-pneumatic-robots-from-volume-fem-to-cosserat-rod">Towards Accurate Modeling of Modular Soft Pneumatic Robots: From Volume FEM to Cosserat Rod</a></li><li><a href="#a-dataset-and-benchmark-for-learning-the-kinematics-of-concentric-tube-continuum-robots">A Dataset and Benchmark for Learning the Kinematics of Concentric Tube Continuum Robots</a></li><li><a href="#nonlinear-dynamics-modeling-and-fault-detection-for-a-soft-trunk-robot-an-adaptive-nn-based-approach">Nonlinear Dynamics Modeling and Fault Detection for a Soft Trunk Robot: An Adaptive NN-Based Approach</a></li><li><a href="#shape-representation-and-modeling-of-tendon-driven-continuum-robots-using-euler-arc-splines">Shape Representation and Modeling of Tendon-Driven Continuum Robots Using Euler Arc Splines</a></li></ul></li><li><a href="#sensingstate-estimation">Sensing/State Estimation</a><ul><li><a href="#environmental-interaction-with-continuum-robots-exploiting-impact">Environmental Interaction with Continuum Robots Exploiting Impact</a></li><li><a href="#tactile-perception-for-growing-robots-via-discrete-curvature-measurements">Tactile Perception for Growing Robots Via Discrete Curvature Measurements</a></li><li><a href="#contact-localization-of-continuum-and-flexible-robot-using-data-driven-approach">Contact Localization of Continuum and Flexible Robot Using Data-Driven Approach</a></li><li><a href="#shape-reconstruction-of-soft-manipulators-using-vision-and-imu-feedback">Shape Reconstruction of Soft Manipulators Using Vision and IMU Feedback</a></li><li><a href="#fbg-based-variable-length-estimation-for-shape-sensing-of-extensible-soft-robotic-manipulators">FBG-Based Variable-Length Estimation for Shape Sensing of Extensible Soft Robotic Manipulators</a></li><li><a href="#a-proprioceptive-method-for-soft-robots-using-inertial-measurement-units">A Proprioceptive Method for Soft Robots Using Inertial Measurement Units</a></li><li><a href="#model-based-contact-detection-and-accommodation-for-soft-bending-actuators-an-integrated-directindirect-adaptive-robust-approach">Model-Based Contact Detection and Accommodation for Soft Bending Actuators: An Integrated Direct/Indirect Adaptive Robust Approach</a></li><li><a href="#3d-curvature-based-tip-load-estimation-for-continuum-robots">3D Curvature-Based Tip Load Estimation for Continuum Robots</a></li><li><a href="#estimating-forces-along-continuum-robots">Estimating Forces Along Continuum Robots</a></li><li><a href="#continuum-body-pose-estimation-from-partial-sensor-information-using-recurrent-neural-networks">Continuum-Body-Pose Estimation from Partial Sensor Information Using Recurrent Neural Networks</a></li></ul></li><li><a href="#motion-planning">Motion Planning</a><ul><li><a href="#equilibrium-manipulation-planning-for-a-soft-elastic-rod-considering-an-external-distributed-force-and-intrinsic-curvature">Equilibrium Manipulation Planning for a Soft Elastic Rod Considering an External Distributed Force and Intrinsic Curvature</a></li><li><a href="#rrt-based-path-planning-for-continuum-arms">RRT*-Based Path Planning for Continuum Arms</a></li><li><a href="#contact-implicit-trajectory-and-grasp-planning-for-soft-continuum-manipulators">Contact-Implicit Trajectory and Grasp Planning for Soft Continuum Manipulators</a></li></ul></li><li><a href="#control">Control</a><ul><li><a href="#autonomous-intraluminal-navigation-of-a-soft-robot-using-deep-learning-based-visual-servoing">Autonomous Intraluminal Navigation of a Soft Robot Using Deep-Learning-Based Visual Servoing</a></li><li><a href="#a-unified-and-modular-model-predictive-control-framework-for-soft-continuum-manipulators-under-internal-and-external-constraints">A Unified and Modular Model Predictive Control Framework for Soft Continuum Manipulators under Internal and External Constraints</a></li><li><a href="#model-based-disturbance-estimation-for-a-fiber-reinforced-soft-manipulator-using-orientation-sensing">Model-Based Disturbance Estimation for a Fiber-Reinforced Soft Manipulator Using Orientation Sensing</a></li><li><a href="#task-space-control-of-continuum-robots-using-underactuated-discrete-rod-models">Task-Space Control of Continuum Robots Using Underactuated Discrete Rod Models</a></li><li><a href="#geometrically-exact-inverse-kinematic-control-of-sof-manipulators-with-general-threadlike-actuators-routing">Geometrically-Exact Inverse Kinematic Control of Sof Manipulators with General Threadlike Actuators’ Routing</a></li><li><a href="#hybrid-eye-in-handeye-to-hand-image-based-visual-servoing-for-soft-continuum-arms">Hybrid Eye-In-Hand/Eye-To-Hand Image Based Visual Servoing for Soft Continuum Arms</a></li><li><a href="#deep-learning-based-compliant-motion-control-of-a-pneumatically-driven-robotic-catheter">Deep-Learning-Based Compliant Motion Control of a Pneumatically-Driven Robotic Catheter</a></li></ul></li></ul>
             </nav>
@@ -612,8 +628,11 @@ Dankelman, Jenny (TU Delft); Moccia, Sara	(Scuola Superiore Sant’Anna); Rosa, 
         
         
 
+  
 
   
+    
+
 
 
   
@@ -628,36 +647,50 @@ Dankelman, Jenny (TU Delft); Moccia, Sara	(Scuola Superiore Sant’Anna); Rosa, 
   </p>
 
 
+  
+
+
         
+
 
   <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2022-10-18T00:00:00-04:00">2022-10-18</time></p>
 
+
       </footer>
 
-      <section class="page__share">
-  
-    <h4 class="page__share-title">Share on</h4>
-  
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
 
-  <a href="https://twitter.com/intent/tweet?text=Continuum+Robots+%40IROS22%20https%3A%2F%2Fwww.opencontinuumrobotics.com%2Fresearch%2F2022%2F10%2F18%2Firos-cr-highlights.html" class="btn btn--twitter" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Twitter"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span> Twitter</span></a>
+  <a href="https://x.com/intent/tweet?text=Continuum+Robots+%40IROS22%20https%3A%2F%2Fwww.opencontinuumrobotics.com%2Fresearch%2F2022%2F10%2F18%2Firos-cr-highlights.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
 
-  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.opencontinuumrobotics.com%2Fresearch%2F2022%2F10%2F18%2Firos-cr-highlights.html" class="btn btn--facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook"><i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span></a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.opencontinuumrobotics.com%2Fresearch%2F2022%2F10%2F18%2Firos-cr-highlights.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
 
-  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.opencontinuumrobotics.com/research/2022/10/18/iros-cr-highlights.html" class="btn btn--linkedin" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span></a>
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.opencontinuumrobotics.com/research/2022/10/18/iros-cr-highlights.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Continuum+Robots+%40IROS22%20https%3A%2F%2Fwww.opencontinuumrobotics.com%2Fresearch%2F2022%2F10%2F18%2Firos-cr-highlights.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
 </section>
 
 
       
-  <nav class="pagination">
+
+  <nav class="pagination" aria-label="Post pagination">
     
-      <a href="/2022/04/14/first-post.html" class="pagination--pager" title="Open Continuum Robotics Project
-">Previous</a>
+      <a href="/2022/04/14/first-post.html" class="pagination--pager" title="Open Continuum Robotics Project">Previous</a>
     
     
-      <a href="/101/2022/10/21/cr-intro.html" class="pagination--pager" title="Continuum Robotics 101
-">Next</a>
+      <a href="/101/2022/10/21/cr-intro.html" class="pagination--pager" title="Continuum Robotics 101">Next</a>
     
   </nav>
+
 
     </div>
 
@@ -678,7 +711,10 @@ Dankelman, Jenny (TU Delft); Moccia, Sara	(Scuola Superiore Sant’Anna); Rosa, 
         <!-- start custom footer snippets -->
 
 <!-- end custom footer snippets -->
-        <div class="page__footer-follow">
+        
+
+
+<div class="page__footer-follow">
   <ul class="social-icons">
     
       <li><strong>Follow:</strong></li>
@@ -693,12 +729,13 @@ Dankelman, Jenny (TU Delft); Moccia, Sara	(Scuola Superiore Sant’Anna); Rosa, 
     
 
     
-      <li><a href="/feed.xml"><i class="fas fa-fw fa-rss-square" aria-hidden="true"></i> Feed</a></li>
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
     
   </ul>
 </div>
 
-<div class="page__footer-copyright">&copy; 2026 <a href="https://www.opencontinuumrobotics.com"></a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://www.opencontinuumrobotics.com"></a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
 
       </footer>
     </div>
