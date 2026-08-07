@@ -8,7 +8,7 @@ layout: default
        style="width:400px; max-width:45%%; height:auto; flex:0 0 auto;" />
   <div style="flex:1 1 320px; min-width:280px;" markdown="1">
 
-## CRAFT - A modular design library
+## CRAFT - A Modular Design Library
 
 
 <div style="display:flex; gap:0.6rem; flex-wrap:wrap; margin:0.6rem 0;">
