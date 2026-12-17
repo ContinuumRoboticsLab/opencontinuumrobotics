@@ -2,14 +2,14 @@
 
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.28.0 by Michael Rose
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
   Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
   Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
 
-<html lang="en-GB" class="no-js">
+<html lang="en-GB" class="no-js" dir="ltr">
   <head>
     
 <meta charset="utf-8">
@@ -105,7 +105,7 @@
 </script>
   </head>
 
-  <body class="layout--single" dir="ltr">
+  <body class="layout--single">
     
 <nav class="skip-links" aria-label="Skip links">
   <ul>
@@ -348,7 +348,7 @@
 <p>In this post, we present a tutorial on how to use our open source <a href="https://github.com/ContinuumRoboticsLab/sb-ftl-cr-planner">sb-ftl-cr-planner</a> codebase. With our implementation, you can define a 3D curve and execute our motion planner to perform FTL motion along the curve. The planner is implemented in Python and uses Matplotlib for visualization.</p>
 
 <h2 id="problem-defintion">Problem Defintion</h2>
-<p>FTL motion is roughly characterized by having the CR body follows the path traced by its tip during insertion <sup id="fnref:FTLDefinition"><a href="#fn:FTLDefinition" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>. The desired path is given as an order set of 3D waypoints \(\mathcal{W}=\{\mathbf{w}_1, \mathbf{w}_2, ..., \mathbf{w}_n\}\). To formalize the requirments of FTL motion, we define two properties that should hold throughout the trajectory.</p>
+<p>FTL motion is roughly characterized by having the CR body follows the path traced by its tip during insertion <sup id="fnref:FTLDefinition" role="doc-noteref"><a href="#fn:FTLDefinition" class="footnote" rel="footnote">1</a></sup>. The desired path is given as an order set of 3D waypoints \(\mathcal{W}=\{\mathbf{w}_1, \mathbf{w}_2, ..., \mathbf{w}_n\}\). To formalize the requirments of FTL motion, we define two properties that should hold throughout the trajectory.</p>
 <ol>
   <li>\(\textbf{Tip tracking}:\) The tip should be placed at waypoint \(\mathbf{w}_i\) when passing through it, and follow a smooth interpolation (e.g, linear) between consecutive waypoints.</li>
   <li>\(\textbf{Shape following:}\) The inserted portion of the robot should minimize deviation from the corresponding segment of the path.</li>
@@ -406,7 +406,7 @@ python run_example.py <span class="nt">--save-history</span> my_plan.json
 </code></pre></div></div>
 
 <p>First, the robot model is initialized with the desired system parameters.</p>
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">robot</span> <span class="o">=</span> <span class="nc">ConstantCurvature</span><span class="p">(</span>
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">robot</span> <span class="o">=</span> <span class="n">ConstantCurvature</span><span class="p">(</span>
     <span class="n">num_segments</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
     <span class="n">segment_lengths</span><span class="o">=</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
     <span class="n">tendon_offset</span><span class="o">=</span><span class="p">[</span><span class="mf">0.2</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">],</span>
@@ -415,24 +415,24 @@ python run_example.py <span class="nt">--save-history</span> my_plan.json
 </code></pre></div></div>
 
 <p>After the robot is created, we define the desired path using the provided helper function and command line arguments,</p>
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">generator</span> <span class="o">=</span> <span class="nc">TaskGenerator</span><span class="p">(</span><span class="n">robot</span><span class="p">)</span>
-<span class="n">waypoints</span> <span class="o">=</span> <span class="nf">_build_curve</span><span class="p">(</span><span class="n">generator</span><span class="p">,</span> <span class="n">args</span><span class="p">.</span><span class="n">curve</span><span class="p">,</span> <span class="n">args</span><span class="p">.</span><span class="n">num_waypoints</span><span class="p">,</span> <span class="n">p1</span><span class="o">=</span><span class="n">args</span><span class="p">.</span><span class="n">p1</span><span class="p">,</span> <span class="n">p2</span><span class="o">=</span><span class="n">args</span><span class="p">.</span><span class="n">p2</span><span class="p">)</span>
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">generator</span> <span class="o">=</span> <span class="n">TaskGenerator</span><span class="p">(</span><span class="n">robot</span><span class="p">)</span>
+<span class="n">waypoints</span> <span class="o">=</span> <span class="n">_build_curve</span><span class="p">(</span><span class="n">generator</span><span class="p">,</span> <span class="n">args</span><span class="p">.</span><span class="n">curve</span><span class="p">,</span> <span class="n">args</span><span class="p">.</span><span class="n">num_waypoints</span><span class="p">,</span> <span class="n">p1</span><span class="o">=</span><span class="n">args</span><span class="p">.</span><span class="n">p1</span><span class="p">,</span> <span class="n">p2</span><span class="o">=</span><span class="n">args</span><span class="p">.</span><span class="n">p2</span><span class="p">)</span>
 </code></pre></div></div>
 
 <p>by default, a quadratic bezier curve is created,</p>
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">generator</span><span class="p">.</span><span class="nf">generate_curved_path</span><span class="p">(</span>
-    <span class="n">np</span><span class="p">.</span><span class="nf">array</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]),</span>
-    <span class="n">np</span><span class="p">.</span><span class="nf">array</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.3</span><span class="p">]),</span>
-    <span class="n">np</span><span class="p">.</span><span class="nf">array</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.6</span><span class="p">]),</span>
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">generator</span><span class="p">.</span><span class="n">generate_curved_path</span><span class="p">(</span>
+    <span class="n">np</span><span class="p">.</span><span class="n">array</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]),</span>
+    <span class="n">np</span><span class="p">.</span><span class="n">array</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.3</span><span class="p">]),</span>
+    <span class="n">np</span><span class="p">.</span><span class="n">array</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.6</span><span class="p">]),</span>
     <span class="n">num_waypoints</span><span class="o">=</span><span class="n">num_waypoints</span><span class="p">,</span>
 <span class="p">)</span>
 </code></pre></div></div>
 
 <p>Now it is time to create the shape library! The high dimensioal configuration space of \(\mathcal{K}\) and nonlinear CR dynamics make iterative optimiztion approaches computationally exspensive. Generating a shape library offline then performing global shape search is the technique that makes our method <strong>Model agnostic, Efficient and Theoretically Guaranteed</strong>. These benefits are discussed more in the <a href="https://arxiv.org/abs/2605.11618">paper</a>.</p>
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">general_follower</span> <span class="o">=</span> <span class="nc">GeneralPathFollower</span><span class="p">(</span><span class="n">robot</span><span class="p">)</span>
-<span class="n">sampler</span> <span class="o">=</span> <span class="n">general_follower</span><span class="p">.</span><span class="nf">get_sampling_methods_by_name</span><span class="p">([</span><span class="n">args</span><span class="p">.</span><span class="n">planner</span><span class="p">])[</span><span class="mi">0</span><span class="p">]</span>
-<span class="bp">...</span>
-<span class="n">follower</span> <span class="o">=</span> <span class="nf">sampler</span><span class="p">(</span><span class="o">**</span><span class="n">sampler_kwargs</span><span class="p">)</span>
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">general_follower</span> <span class="o">=</span> <span class="n">GeneralPathFollower</span><span class="p">(</span><span class="n">robot</span><span class="p">)</span>
+<span class="n">sampler</span> <span class="o">=</span> <span class="n">general_follower</span><span class="p">.</span><span class="n">get_sampling_methods_by_name</span><span class="p">([</span><span class="n">args</span><span class="p">.</span><span class="n">planner</span><span class="p">])[</span><span class="mi">0</span><span class="p">]</span>
+<span class="p">...</span>
+<span class="n">follower</span> <span class="o">=</span> <span class="n">sampler</span><span class="p">(</span><span class="o">**</span><span class="n">sampler_kwargs</span><span class="p">)</span>
 </code></pre></div></div>
 <p>Initalizing the <code class="language-plaintext highlighter-rouge">sampler</code> class generates the shape library using the provided <code class="language-plaintext highlighter-rouge">robot</code> object and saves the library as an attribute.</p>
 
@@ -444,8 +444,8 @@ A core feature of our motion planner is that the shape library can be generated 
 
 <p>Finally, lets Follow-The-Leader!</p>
 
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">history</span> <span class="o">=</span> <span class="n">follower</span><span class="p">.</span><span class="nf">follow_path</span><span class="p">(</span><span class="n">waypoints</span><span class="p">)</span>
-<span class="n">interp_history</span><span class="p">,</span> <span class="n">interp_waypoints</span> <span class="o">=</span> <span class="n">general_follower</span><span class="p">.</span><span class="nf">interpolate_mp</span><span class="p">(</span>
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">history</span> <span class="o">=</span> <span class="n">follower</span><span class="p">.</span><span class="n">follow_path</span><span class="p">(</span><span class="n">waypoints</span><span class="p">)</span>
+<span class="n">interp_history</span><span class="p">,</span> <span class="n">interp_waypoints</span> <span class="o">=</span> <span class="n">general_follower</span><span class="p">.</span><span class="n">interpolate_mp</span><span class="p">(</span>
     <span class="n">history</span><span class="p">,</span> <span class="n">steps_per_waypoint</span><span class="o">=</span><span class="n">args</span><span class="p">.</span><span class="n">interpolation_steps</span><span class="p">,</span> <span class="n">enable_optimization</span><span class="o">=</span><span class="bp">True</span>
 <span class="p">)</span>
 </code></pre></div></div>
@@ -454,9 +454,9 @@ A core feature of our motion planner is that the shape library can be generated 
 <p>Once the motion plan is created, we include support to record deviation statistics and save the motion plan to disk.</p>
 
 <p>Matplotlib is used to visualize the motion plan,</p>
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">visualizer</span> <span class="o">=</span> <span class="nc">PathVisualizer</span><span class="p">(</span><span class="n">robot</span><span class="p">)</span>
-<span class="n">visualizer</span><span class="p">.</span><span class="nf">plot_history</span><span class="p">(</span><span class="n">history</span><span class="p">,</span> <span class="n">waypoints</span><span class="p">,</span> <span class="n">show_animation</span><span class="o">=</span><span class="bp">True</span><span class="p">)</span>
-<span class="n">visualizer</span><span class="p">.</span><span class="nf">plot_history</span><span class="p">(</span><span class="n">interp_history</span><span class="p">,</span> <span class="n">waypoints</span><span class="p">,</span> <span class="n">show_animation</span><span class="o">=</span><span class="bp">True</span><span class="p">,</span> <span class="n">animation_interval</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">visualizer</span> <span class="o">=</span> <span class="n">PathVisualizer</span><span class="p">(</span><span class="n">robot</span><span class="p">)</span>
+<span class="n">visualizer</span><span class="p">.</span><span class="n">plot_history</span><span class="p">(</span><span class="n">history</span><span class="p">,</span> <span class="n">waypoints</span><span class="p">,</span> <span class="n">show_animation</span><span class="o">=</span><span class="bp">True</span><span class="p">)</span>
+<span class="n">visualizer</span><span class="p">.</span><span class="n">plot_history</span><span class="p">(</span><span class="n">interp_history</span><span class="p">,</span> <span class="n">waypoints</span><span class="p">,</span> <span class="n">show_animation</span><span class="o">=</span><span class="bp">True</span><span class="p">,</span> <span class="n">animation_interval</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
 </code></pre></div></div>
 <p>both the sparse motion plan and interpolated motion plan are animated. The animation for the sparse plan (left) and interpolated plan (right) are shown below.</p>
 
@@ -472,7 +472,7 @@ A core feature of our motion planner is that the shape library can be generated 
 
 <div class="footnotes" role="doc-endnotes">
   <ol>
-    <li id="fn:FTLDefinition">
+    <li id="fn:FTLDefinition" role="doc-endnote">
       <p>Maria Neumann and Jessica Burgner-Kahrs. Considerations for follow-the-leader motion of extensible tendon-driven continuum robots. IEEE International Conference on Robotics and Automation, pages 917–923, 2016. doi: <a href="https://doi.org/10.1109/ICRA.2016.7487223">10.1109/ICRA.2016.7487223</a> <a href="#fnref:FTLDefinition" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
@@ -573,8 +573,6 @@ A core feature of our motion planner is that the shape library can be generated 
 
 <div class="page__footer-follow">
   <ul class="social-icons">
-    
-      <li><strong>Follow:</strong></li>
     
 
     

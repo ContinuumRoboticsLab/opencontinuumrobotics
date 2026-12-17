@@ -2,14 +2,14 @@
 
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.28.0 by Michael Rose
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
   Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
   Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
 
-<html lang="en-GB" class="no-js">
+<html lang="en-GB" class="no-js" dir="ltr">
   <head>
     
 <meta charset="utf-8">
@@ -105,7 +105,7 @@
 </script>
   </head>
 
-  <body class="layout--single" dir="ltr">
+  <body class="layout--single">
     
 <nav class="skip-links" aria-label="Skip links">
   <ul>
@@ -381,7 +381,7 @@ Continuum robots differ fundamentally from traditional robots, as they are joint
 <!-- Courtesy of embedresponsively.com -->
 
 <div class="responsive-video-container">
-    <iframe src="https://www.youtube-nocookie.com/embed/JbGhtpSfPmU" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/JbGhtpSfPmU" title="YouTube video player" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
   </div>
 
 <h3 id="example-2-snake-arm-robot">Example 2: Snake-arm Robot</h3>
@@ -391,7 +391,7 @@ Continuum robots differ fundamentally from traditional robots, as they are joint
 <!-- Courtesy of embedresponsively.com -->
 
 <div class="responsive-video-container">
-    <iframe src="https://www.youtube-nocookie.com/embed/Ij8VX9YUT_Y" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/Ij8VX9YUT_Y" title="YouTube video player" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
   </div>
 
 <h3 id="example-3-multi-articulated-instruments">Example 3: Multi-articulated Instruments</h3>
@@ -400,7 +400,7 @@ Continuum robots differ fundamentally from traditional robots, as they are joint
 <!-- Courtesy of embedresponsively.com -->
 
 <div class="responsive-video-container">
-    <iframe src="https://player.vimeo.com/video/462286259?dnt=true" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
+    <iframe src="https://player.vimeo.com/video/462286259?dnt=true" title="Vimeo video player" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
   </div>
 
 <h3 id="example-4-soft-finger-gripper">Example 4: Soft Finger Gripper</h3>
@@ -409,7 +409,7 @@ Continuum robots differ fundamentally from traditional robots, as they are joint
 <!-- Courtesy of embedresponsively.com -->
 
 <div class="responsive-video-container">
-    <iframe src="https://www.youtube-nocookie.com/embed/4HVSr3ouCdk" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/4HVSr3ouCdk" title="YouTube video player" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
   </div>
 
 <p class="notice"><strong>Note:</strong> Examples 1 and 2 are showing continuum robots comparable in size to conventional serial arm robots, while Examples 3 and 4 show smaller scale continuum robots. High dexterity and continuously bending is particularly useful at small scales as this is where conventional serial arm robots fail due to miniaturization constraints. As continuum robotics is an artive area of research, we have not yet seen too many continuum robots being available in commercial products.</p>
@@ -417,21 +417,21 @@ Continuum robots differ fundamentally from traditional robots, as they are joint
 <h2 id="definition">Definition</h2>
 <p>Researchers in the continuum robot community have not yet converged to a single definition, such that there exist three major definitions, which are stated in chronological order.</p>
 
-<p>The very first formal definition of continuum robots as a class of robots was proposed by <strong>Robinson &amp; Davies</strong><sup id="fnref:fn1"><a href="#fn:fn1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> in 1999:</p>
+<p>The very first formal definition of continuum robots as a class of robots was proposed by <strong>Robinson &amp; Davies</strong><sup id="fnref:fn1" role="doc-noteref"><a href="#fn:fn1" class="footnote" rel="footnote">1</a></sup> in 1999:</p>
 <blockquote>
   <p>Continuum robots do not contain rigid links and identifiable rotational joints. Instead the structures bend continuously along their length via elastic deformation and produce motion through the generation of smooth curves, similar to tentacles or tongues of the animal kingdom.</p>
 </blockquote>
 
 <p>The definition focusses on the appearance of continuum robots and puts continuous bending and elastic deformation as key characteristics. It also explicitly excludes rigid links and identifiable joints, such that snake-like robot structures as in Example 2 would formally not qualify for a continuum robot based on this definition.</p>
 
-<p>Defining a continuum robot by relating its kinematic structure to the animal kingdom was proposed by <strong>Walker</strong><sup id="fnref:fn2"><a href="#fn:fn2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup> in 2013:</p>
+<p>Defining a continuum robot by relating its kinematic structure to the animal kingdom was proposed by <strong>Walker</strong><sup id="fnref:fn2" role="doc-noteref"><a href="#fn:fn2" class="footnote" rel="footnote">2</a></sup> in 2013:</p>
 <blockquote>
   <p>Continuum robots can be viewed as being invertebrate robots, as compared with the vertebrate design of conventional rigid-link robots. Continuum robots can bend (and often extend/contract and sometimes twist) at any point along their structure.</p>
 </blockquote>
 
 <p>This definition follows the formalism of invertebrates, i.e. animals without a backbone or bony skeleton. According to this, continuum robots have no rigid links and joints as well. Interestingly, the structure of a continuum robot is often referred to as its backbone - even though it is continuous. In comparison to Robinson &amp; Davies definition, Walker’s definition explicitly includes extension and contraction as a characteristic of continuum robots.</p>
 
-<p>To mathematically formalize the existing definitions, <strong>Burgner-Kahrs, Rucker &amp; Choset</strong><sup id="fnref:fn3"><a href="#fn:fn3" class="footnote" rel="footnote" role="doc-noteref">3</a></sup> propose the following definition:</p>
+<p>To mathematically formalize the existing definitions, <strong>Burgner-Kahrs, Rucker &amp; Choset</strong><sup id="fnref:fn3" role="doc-noteref"><a href="#fn:fn3" class="footnote" rel="footnote">3</a></sup> propose the following definition:</p>
 <blockquote>
   <p>A continuum robot is an actuatable structure, whose constitutive material forms curves with continuous tangent vectors.</p>
 </blockquote>
@@ -457,13 +457,13 @@ Continuum robots differ fundamentally from traditional robots, as they are joint
 
 <div class="footnotes" role="doc-endnotes">
   <ol>
-    <li id="fn:fn1">
+    <li id="fn:fn1" role="doc-endnote">
       <p>G. Robinson and J.B.C. Davies: Continuum robots - a state of the art. IEEE International Conference on Robotics and Automation, 1999, pp. 2849-2854 vol.4, doi: <a href="https://dx.doi.org/10.1109/ROBOT.1999.774029">10.1109/ROBOT.1999.774029</a>. <a href="#fnref:fn1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:fn2">
+    <li id="fn:fn2" role="doc-endnote">
       <p>I.D. Walker: Continuous Backbone “Continuum” Robot Manipulators. ISRN Robotics, 2013, pp.1–19. doi: <a href="https://doi.org/10.5402/2013/726506">10.5402/2013/726506</a> <a href="#fnref:fn2" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:fn3">
+    <li id="fn:fn3" role="doc-endnote">
       <p>J. Burgner-Kahrs, D.C. Rucker and H. Choset: Continuum Robots for Medical Applications: A Survey. IEEE Transactions on Robotics, 31(6), pp.1261–1280. doi: <a href="https://doi.org/10.1109/TRO.2015.2489500">10.1109/TRO.2015.2489500</a> <a href="#fnref:fn3" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
@@ -564,8 +564,6 @@ Continuum robots differ fundamentally from traditional robots, as they are joint
 
 <div class="page__footer-follow">
   <ul class="social-icons">
-    
-      <li><strong>Follow:</strong></li>
     
 
     

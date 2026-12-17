@@ -2,14 +2,14 @@
 
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.28.0 by Michael Rose
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
   Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
   Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
 
-<html lang="en-GB" class="no-js">
+<html lang="en-GB" class="no-js" dir="ltr">
   <head>
     
 <meta charset="utf-8">
@@ -105,7 +105,7 @@
 </script>
   </head>
 
-  <body class="layout--single" dir="ltr">
+  <body class="layout--single">
     
 <nav class="skip-links" aria-label="Skip links">
   <ul>
@@ -341,7 +341,7 @@
             </nav>
           </aside>
         
-        <p>In a previous <a href="https://www.opencontinuumrobotics.com/research/2024/04/05/tdcr-can.html">blogpost</a>, we explained a new approach for contact aided motion planning. As part of our OpenCR project, we have open sourced the model we use for simulation<sup id="fnref:Ashwin"><a href="#fn:Ashwin" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>. Additional implementation details and examples can be found in our paper<sup id="fnref:Rao"><a href="#fn:Rao" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>.</p>
+        <p>In a previous <a href="https://www.opencontinuumrobotics.com/research/2024/04/05/tdcr-can.html">blogpost</a>, we explained a new approach for contact aided motion planning. As part of our OpenCR project, we have open sourced the model we use for simulation<sup id="fnref:Ashwin" role="doc-noteref"><a href="#fn:Ashwin" class="footnote" rel="footnote">1</a></sup>. Additional implementation details and examples can be found in our paper<sup id="fnref:Rao" role="doc-noteref"><a href="#fn:Rao" class="footnote" rel="footnote">2</a></sup>.</p>
 
 <p>In this blog we present a tutorial on how to use our open source <a href="https://github.com/ContinuumRoboticsLab/OpenTDCRContactModel">OpenTDCRContactModel</a>. With our code, you can build custom taskspaces with circular obstacles and apply our contact-aided search to tendon driven continuum robots to reach a target position in a 2D taskspace. The model is implemented in C++ and Matlab. We also provide an easy to use interface written in Python. For a quickstart, have a look to our <a href="https://colab.research.google.com/drive/12blCye60rOwlRdw1ya80a9P254LK0z9w?usp=sharing#scrollTo=YBk1qHRE2Iwe">Google collab demo notebook</a>.</p>
 
@@ -401,7 +401,7 @@ config_init.run_forward_model(workspace, True, "KINEMATIC_CPP")
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>taskspace.generate_path(initial_Node, target=[x, y, z], filename='filename')
 </code></pre></div></div>
 
-<p>This method performs a greedy heuristic search through joint space sequences using Euclidean distance as a metric. More details can be found in Rao et al.<sup id="fnref:Rao:1"><a href="#fn:Rao" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>  The heuristic can be replaced with a custom heuristic you wish to investigate. Feel free to play around with it. The heuristic is defined in <code class="language-plaintext highlighter-rouge">/utils/taskspace.py</code>. Alternatively, you may load one of the premade path located in <code class="language-plaintext highlighter-rouge">/sample_paths</code>.</p>
+<p>This method performs a greedy heuristic search through joint space sequences using Euclidean distance as a metric. More details can be found in Rao et al.<sup id="fnref:Rao:1" role="doc-noteref"><a href="#fn:Rao" class="footnote" rel="footnote">2</a></sup>  The heuristic can be replaced with a custom heuristic you wish to investigate. Feel free to play around with it. The heuristic is defined in <code class="language-plaintext highlighter-rouge">/utils/taskspace.py</code>. Alternatively, you may load one of the premade path located in <code class="language-plaintext highlighter-rouge">/sample_paths</code>.</p>
 
 <h3 id="forward-kinematics">Forward kinematics</h3>
 <p>After the path is created, we then iterate over each position in the joint space csv file previously created. The forward kinematics of each value is calculated and saved to a list <code class="language-plaintext highlighter-rouge">traced_path</code>.</p>
@@ -452,10 +452,10 @@ helpers.saveFigure()
 
 <div class="footnotes" role="doc-endnotes">
   <ol>
-    <li id="fn:Ashwin">
+    <li id="fn:Ashwin" role="doc-endnote">
       <p>K.P. Ashwin, Soumya Kanti Mahapatra, Ashitava Ghosal: Profile and contact force estimation of cable-driven continuum robots in presence of obstacles. Mechanism and Machine Theory, 164:104404, 2021. doi: <a href="https://doi.org/10.1016/j.mechmachtheory.2021.104404">10.1016/j.mechmachtheory.2021.104404</a> <a href="#fnref:Ashwin" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:Rao">
+    <li id="fn:Rao" role="doc-endnote">
       <p>Priyanka Rao, Itai Spigelman, Oren Salzman, Jessica Burgner-Kahrs: Computationally Efficient Lookahead Search for Contact-aided Navigation for Tendon-driven Continuum Robots. CRL, 164:104404, 2024. <a href="https://crl.utm.utoronto.ca/assets/paper/2024_ROBOSOFT_Lookahead.pdf">pdf</a> <a href="#fnref:Rao" class="reversefootnote" role="doc-backlink">&#8617;</a> <a href="#fnref:Rao:1" class="reversefootnote" role="doc-backlink">&#8617;<sup>2</sup></a></p>
     </li>
   </ol>
@@ -556,8 +556,6 @@ helpers.saveFigure()
 
 <div class="page__footer-follow">
   <ul class="social-icons">
-    
-      <li><strong>Follow:</strong></li>
     
 
     

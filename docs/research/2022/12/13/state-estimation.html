@@ -2,14 +2,14 @@
 
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.28.0 by Michael Rose
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
   Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
   Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
 
-<html lang="en-GB" class="no-js">
+<html lang="en-GB" class="no-js" dir="ltr">
   <head>
     
 <meta charset="utf-8">
@@ -105,7 +105,7 @@
 </script>
   </head>
 
-  <body class="layout--single wide" dir="ltr">
+  <body class="layout--single wide">
     
 <nav class="skip-links" aria-label="Skip links">
   <ul>
@@ -353,7 +353,7 @@ This might make it challenging to apply such models in, for instance, real-time 
 <p>Thus, state estimation approaches, which use additional sensor information to estimate the shape of continuum robots and can therefor account and compensate for such model inaccuracies, are promising.
 To this end, there is an open need for computationally efficient algorithms which can fuse models (which are known to be generally less accurate than for rigid robots) with appropriate measurements from sensors.</p>
 
-<p>Througout the following, we want to give a brief overview on one particular method for the state estimation of continuum robots using Gaussian process regression, which we have recently published<sup id="fnref:fn1"><a href="#fn:fn1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> in the International Journal of Robotics Research in collaboration with Professor Tim Barfoot (ASRL, University of Toronto, Canada).</p>
+<p>Througout the following, we want to give a brief overview on one particular method for the state estimation of continuum robots using Gaussian process regression, which we have recently published<sup id="fnref:fn1" role="doc-noteref"><a href="#fn:fn1" class="footnote" rel="footnote">1</a></sup> in the International Journal of Robotics Research in collaboration with Professor Tim Barfoot (ASRL, University of Toronto, Canada).</p>
 
 <h2 id="simplified-cosserat-rod-model">Simplified Cosserat Rod Model</h2>
 
@@ -381,7 +381,7 @@ The equations above can be rearranged so that we obtain a system of ordinary dif
 
 <h2 id="gaussian-process-regression">Gaussian Process Regression</h2>
 
-<p>In our work, we are using a batch state estimation framework in \(SE(3)\), which has first been proposed for the trajectory estimation of mobile robots by Anderson et al.<sup id="fnref:fn2"><a href="#fn:fn2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>.
+<p>In our work, we are using a batch state estimation framework in \(SE(3)\), which has first been proposed for the trajectory estimation of mobile robots by Anderson et al.<sup id="fnref:fn2" role="doc-noteref"><a href="#fn:fn2" class="footnote" rel="footnote">2</a></sup>.
 In order to estimate the state of a continuum robot along its length, we want to derive a simple Gaussian process prior, including mean and covariance functions, in the following form:
 \(\mathbf{x}(s) \sim \mathcal{GP}( \check{\mathbf{x}}(s), \check{\mathbf{P}}(s,s^\prime))\)</p>
 
@@ -455,7 +455,7 @@ The details are again omitted here, but can be found in our paper.</p>
 
 <p>To summarize, the main benefits of our proposed approach are its universal applicability to most types of continuum robots, its fast computation times as well as the ability to interpolate the robot’s state and uncertainties at any arclength in a straightforward manner.</p>
 
-<p class="notice"><strong><em>Further Reading</em></strong>: You can check out the theoretical and implementation details as well as our achieved results (both in simulation and experiments) in our <a href="https://journals.sagepub.com/doi/epub/10.1177/02783649221128843">open access publication</a><sup id="fnref:fn1:1"><a href="#fn:fn1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>.
+<p class="notice"><strong><em>Further Reading</em></strong>: You can check out the theoretical and implementation details as well as our achieved results (both in simulation and experiments) in our <a href="https://journals.sagepub.com/doi/epub/10.1177/02783649221128843">open access publication</a><sup id="fnref:fn1:1" role="doc-noteref"><a href="#fn:fn1" class="footnote" rel="footnote">1</a></sup>.
 For further reading on the state estimation in robotics, we point the reader to 
 <a href="http://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf">Tim Barfoot’s book on state estimation</a>, which can serve as an excellent starting point and resource.
 <a href="https://journals.sagepub.com/doi/epub/10.1177/02783649221128843" class="btn btn--info">Paper</a></p>
@@ -464,10 +464,10 @@ For further reading on the state estimation in robotics, we point the reader to
 
 <div class="footnotes" role="doc-endnotes">
   <ol>
-    <li id="fn:fn1">
+    <li id="fn:fn1" role="doc-endnote">
       <p>Lilge S, Barfoot TD, Burgner-Kahrs J: Continuum robot state estimation using Gaussian process regression on SE(3). The International Journal of Robotics Research, 41(13-14):1099-1120, 2022. doi: <a href="https://doi.org/10.1177/02783649221128843">10.1177/02783649221128843</a> <a href="#fnref:fn1" class="reversefootnote" role="doc-backlink">&#8617;</a> <a href="#fnref:fn1:1" class="reversefootnote" role="doc-backlink">&#8617;<sup>2</sup></a></p>
     </li>
-    <li id="fn:fn2">
+    <li id="fn:fn2" role="doc-endnote">
       <p>Anderson S, Barfoot TD: Full STEAM Ahead: exactly sparse Gaussian process regression for batch continuous-time trajectory estimation on SE(3). IEEE/RSJ international conference on intelligent robots and systems (IROS), 2015. doi: <a href="https://doi.org/10.1109/IROS.2015.7353368">10.1109/IROS.2015.7353368</a> <a href="#fnref:fn2" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
@@ -568,8 +568,6 @@ For further reading on the state estimation in robotics, we point the reader to
 
 <div class="page__footer-follow">
   <ul class="social-icons">
-    
-      <li><strong>Follow:</strong></li>
     
 
     

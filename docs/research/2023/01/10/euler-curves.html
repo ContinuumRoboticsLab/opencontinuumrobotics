@@ -2,14 +2,14 @@
 
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.28.0 by Michael Rose
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
   Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
   Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
 
-<html lang="en-GB" class="no-js">
+<html lang="en-GB" class="no-js" dir="ltr">
   <head>
     
 <meta charset="utf-8">
@@ -105,7 +105,7 @@
 </script>
   </head>
 
-  <body class="layout--single" dir="ltr">
+  <body class="layout--single">
     
 <nav class="skip-links" aria-label="Skip links">
   <ul>
@@ -352,7 +352,7 @@ the robot.</p>
 backbone approximations made in literature. It has been shown that if
 there is no external gravitational, frictional, applied forces on the
 backbone, the tendon forces can be approximated by a constant moment
-applied on the segment <sup id="fnref:Camarillo2008"><a href="#fn:Camarillo2008" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>. Since it requires only two
+applied on the segment <sup id="fnref:Camarillo2008" role="doc-noteref"><a href="#fn:Camarillo2008" class="footnote" rel="footnote">1</a></sup>. Since it requires only two
 parameters to represent the robot and uses geometrical assumptions, many
 closed form analytical models have been proposed that are
 computationally inexpensive as the formulation can be expressed as
@@ -374,9 +374,9 @@ in curvature as shown below, and results in deviation from the CC shape.</p>
 </table>
 
 <p>At ICRA 2019, Euler curves were proposed to represent long, heavy
-continuum robots <sup id="fnref:Gonthina2019"><a href="#fn:Gonthina2019" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>. These are curves that have a linearly
+continuum robots <sup id="fnref:Gonthina2019" role="doc-noteref"><a href="#fn:Gonthina2019" class="footnote" rel="footnote">2</a></sup>. These are curves that have a linearly
 varying curvatures. Since long heavy continuum robots bend under the
-influence of gravity, we hypothesized <sup id="fnref:Rao2021a"><a href="#fn:Rao2021a" class="footnote" rel="footnote" role="doc-noteref">3</a></sup> <sup id="fnref:Rao2022"><a href="#fn:Rao2022" class="footnote" rel="footnote" role="doc-noteref">4</a></sup> that they
+influence of gravity, we hypothesized <sup id="fnref:Rao2021a" role="doc-noteref"><a href="#fn:Rao2021a" class="footnote" rel="footnote">3</a></sup> <sup id="fnref:Rao2022" role="doc-noteref"><a href="#fn:Rao2022" class="footnote" rel="footnote">4</a></sup> that they
 can be used to represent the backbone experiencing an external force at
 the tip as well.</p>
 
@@ -395,7 +395,7 @@ computation. In order to retain the advantage of the CC representation,
 where the configuration to task space mapping is computed by efficient
 matrix operations, we use the Euler Arc Spline (EAS) representation.
 This EAS representation of an Euler curve was first proposed by Meek and Walton
-<sup id="fnref:Meek2004"><a href="#fn:Meek2004" class="footnote" rel="footnote" role="doc-noteref">5</a></sup> in the context of clothoids. To represent a continummum robot backbone with EAS, we use a series of arcs whose
+<sup id="fnref:Meek2004" role="doc-noteref"><a href="#fn:Meek2004" class="footnote" rel="footnote">5</a></sup> in the context of clothoids. To represent a continummum robot backbone with EAS, we use a series of arcs whose
 curvatures are linearly constrained and assumed to be in arithmetic progression as illustrated here:</p>
 
 <table>
@@ -447,33 +447,33 @@ find the optimum routing to reach a particular target.</p>
 
 <p><img src="https://www.opencontinuumrobotics.com/assets/images/posts/research/euler_curve_table.png" alt="img" class="align-center" /></p>
 
-<p class="notice--success"><strong><em>Further Reading:</em></strong> Curious to learn more about the use of Euler Arc Splines to model tendon-driven continuum robots? We published our finding in the IEEE Robotics &amp; Automation Letters<sup id="fnref:Rao2022:1"><a href="#fn:Rao2022" class="footnote" rel="footnote" role="doc-noteref">4</a></sup> and presented our work at the IEEE International Conference on Intelligent Robots and Systems in 2022. For a quick summary, watch the video recording below! 
+<p class="notice--success"><strong><em>Further Reading:</em></strong> Curious to learn more about the use of Euler Arc Splines to model tendon-driven continuum robots? We published our finding in the IEEE Robotics &amp; Automation Letters<sup id="fnref:Rao2022:1" role="doc-noteref"><a href="#fn:Rao2022" class="footnote" rel="footnote">4</a></sup> and presented our work at the IEEE International Conference on Intelligent Robots and Systems in 2022. For a quick summary, watch the video recording below! 
 <a href="https://www.cs.toronto.edu/~jbk/pubs/2022_Rao_TDCR-EAS_RAL_preprint.pdf" class="btn btn--info">Paper</a> 
 <a href="https://youtu.be/kavIG50nVb0" class="btn btn--success">Video</a></p>
 
 <!-- Courtesy of embedresponsively.com -->
 
 <div class="responsive-video-container">
-    <iframe src="https://www.youtube-nocookie.com/embed/kavIG50nVb0" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/kavIG50nVb0" title="YouTube video player" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe>
   </div>
 
 <h2 id="references">References</h2>
 
 <div class="footnotes" role="doc-endnotes">
   <ol>
-    <li id="fn:Camarillo2008">
+    <li id="fn:Camarillo2008" role="doc-endnote">
       <p>D. B. Camarillo, C. F. Milne, C. R. Carlson, M. R. Zinn, J. K. Salisbury: Mechanics modeling of tendon-driven continuum manipulators. IEEE Transactions on Robotics, 24(6):1262–1273, 2008. doi: <a href="https://doi.org/10.1109/TRO.2008.2002311">10.1109/TRO.2008.2002311</a> <a href="#fnref:Camarillo2008" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:Gonthina2019">
+    <li id="fn:Gonthina2019" role="doc-endnote">
       <p>P. S. Gonthina, A. D. Kapadia, I. S. Godage, I. D. Walker: Modeling variable curvature parallel continuum robots using euler curves. IEEE International Conference on Robotics and Automation, pp. 1679–1685, 2019. doi: <a href="https://doi.org/10.1109/ICRA.2019.8794238">10.1109/ICRA.2019.8794238</a> <a href="#fnref:Gonthina2019" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:Rao2021a">
+    <li id="fn:Rao2021a" role="doc-endnote">
       <p>P. Rao, Q. Peyron, S. Lilge, J. Burgner-Kahrs: How to Model TendonDriven Continuum Robots and Benchmark Modelling Performance. Frontiers in Robotics and AI, vol. 7, p. 223, 2021. doi: <a href="https://doi.org/10.3389/frobt.2020.630245">10.3389/frobt.2020.630245</a> <a href="#fnref:Rao2021a" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:Rao2022">
+    <li id="fn:Rao2022" role="doc-endnote">
       <p>P. Rao, Q. Peyron, and J. Burgner-Kahrs: Shape representation and modeling of tendon-driven continuum robots using euler arc splines. IEEE Robotics and Automation Letters, 7(3):8114–8121, 2022. doi: <a href="https://doi.org/10.1109/LRA.2022.3185377">10.1109/LRA.2022.3185377</a> <a href="#fnref:Rao2022" class="reversefootnote" role="doc-backlink">&#8617;</a> <a href="#fnref:Rao2022:1" class="reversefootnote" role="doc-backlink">&#8617;<sup>2</sup></a></p>
     </li>
-    <li id="fn:Meek2004">
+    <li id="fn:Meek2004" role="doc-endnote">
       <p>D. S. Meek and D. J. Walton: An arc spline approximation to a clothoid. Journal of Computational and Applied Mathematics, 170(1):5977, 2004. doi: <a href="https://doi.org/10.1016/j.cam.2003.12.038">10.1016/j.cam.2003.12.038</a> <a href="#fnref:Meek2004" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
@@ -574,8 +574,6 @@ find the optimum routing to reach a particular target.</p>
 
 <div class="page__footer-follow">
   <ul class="social-icons">
-    
-      <li><strong>Follow:</strong></li>
     
 
     

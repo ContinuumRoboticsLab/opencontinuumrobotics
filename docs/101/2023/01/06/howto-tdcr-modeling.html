@@ -2,14 +2,14 @@
 
 <!doctype html>
 <!--
-  Minimal Mistakes Jekyll Theme 4.28.0 by Michael Rose
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
   Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
   Copyright 2024-2026 iBug - ibugone.com | @iBug
   Free for personal and commercial use under the MIT license
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
 
-<html lang="en-GB" class="no-js">
+<html lang="en-GB" class="no-js" dir="ltr">
   <head>
     
 <meta charset="utf-8">
@@ -105,7 +105,7 @@
 </script>
   </head>
 
-  <body class="layout--single" dir="ltr">
+  <body class="layout--single">
     
 <nav class="skip-links" aria-label="Skip links">
   <ul>
@@ -422,7 +422,7 @@ and moments.</p>
 </ul>
 
 <p>The steps described above largely follow our review paper
-<sup id="fnref:Rao2021a"><a href="#fn:Rao2021a" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>, where we classified different modeling approached based on the backone parameters required to define the backbone and the assumed tendon path.</p>
+<sup id="fnref:Rao2021a" role="doc-noteref"><a href="#fn:Rao2021a" class="footnote" rel="footnote">1</a></sup>, where we classified different modeling approached based on the backone parameters required to define the backbone and the assumed tendon path.</p>
 
 <table>
   <tbody>
@@ -442,10 +442,10 @@ choose from, the foremost factor to consider is the tradeoff between
 accuracy and computation time that best suits our application. The
 more number of physical phenomenon that are considered, the more
 accurate the ensuing model. However, this might also entail a tradeoff
-on the computation time. In the second half of our review paper<sup id="fnref:Rao2021a:1"><a href="#fn:Rao2021a" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>, we analyse this tradeoff
+on the computation time. In the second half of our review paper<sup id="fnref:Rao2021a:1" role="doc-noteref"><a href="#fn:Rao2021a" class="footnote" rel="footnote">1</a></sup>, we analyse this tradeoff
 for some common models in the literature with in-depth analysis and summary for your reference.</p>
 
-<p>We provide open-source code of all the models we use for the analysis in our review paper <sup id="fnref:Rao2021a:2"><a href="#fn:Rao2021a" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> on GitHub:</p>
+<p>We provide open-source code of all the models we use for the analysis in our review paper <sup id="fnref:Rao2021a:2" role="doc-noteref"><a href="#fn:Rao2021a" class="footnote" rel="footnote">1</a></sup> on GitHub:</p>
 
 <p><a href="https://github.com/ContinuumRoboticsLab/tdcr-modeling"><img src="https://www.opencontinuumrobotics.com/assets/images/posts/github_modelingTDCR_link_image.png" alt="Github" class="align-center" /></a></p>
 
@@ -455,26 +455,26 @@ the robot parameters can be varied based on your application. The following mode
 <ul>
   <li>
     <p>A geometry based modeling approach assuming constant curvature
-bending for each segment (Constant Curvature Model) <sup id="fnref:Webster2010"><a href="#fn:Webster2010" class="footnote" rel="footnote" role="doc-noteref">2</a></sup></p>
+bending for each segment (Constant Curvature Model) <sup id="fnref:Webster2010" role="doc-noteref"><a href="#fn:Webster2010" class="footnote" rel="footnote">2</a></sup></p>
   </li>
   <li>
     <p>A static modeling approach modeling assuming constant curvature
 bending for each subsegment, i.e. between neighbouring disks
-(Piecewise Constant Curvature Model) <sup id="fnref:Yuan2019"><a href="#fn:Yuan2019" class="footnote" rel="footnote" role="doc-noteref">3</a></sup></p>
+(Piecewise Constant Curvature Model) <sup id="fnref:Yuan2019" role="doc-noteref"><a href="#fn:Yuan2019" class="footnote" rel="footnote">3</a></sup></p>
   </li>
   <li>
     <p>A static modeling approach modeling each subsegment as a pseudo
 rigid body with virtual discrete joints (Pseudo Rigid Body Model)
-<sup id="fnref:Rao2021a:3"><a href="#fn:Rao2021a" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> <strong><em>(Proposed independently in our paper)</em></strong></p>
+<sup id="fnref:Rao2021a:3" role="doc-noteref"><a href="#fn:Rao2021a" class="footnote" rel="footnote">1</a></sup> <strong><em>(Proposed independently in our paper)</em></strong></p>
   </li>
   <li>
     <p>A static modeling approach modeling each segment as a Cosserat rods
-subject to tendon loads (Cosserat Rod Model) <sup id="fnref:Rucker2011"><a href="#fn:Rucker2011" class="footnote" rel="footnote" role="doc-noteref">4</a></sup></p>
+subject to tendon loads (Cosserat Rod Model) <sup id="fnref:Rucker2011" role="doc-noteref"><a href="#fn:Rucker2011" class="footnote" rel="footnote">4</a></sup></p>
   </li>
   <li>
     <p>A static modeling approach modeling each subsegment, i.e. between
 neighbouring disks, as a Cosserat rod subject to tendon loads
-(Subsegment Cosserat Rod Model) <sup id="fnref:Gao2017"><a href="#fn:Gao2017" class="footnote" rel="footnote" role="doc-noteref">5</a></sup></p>
+(Subsegment Cosserat Rod Model) <sup id="fnref:Gao2017" role="doc-noteref"><a href="#fn:Gao2017" class="footnote" rel="footnote">5</a></sup></p>
   </li>
 </ul>
 
@@ -488,19 +488,19 @@ neighbouring disks, as a Cosserat rod subject to tendon loads
 
 <div class="footnotes" role="doc-endnotes">
   <ol>
-    <li id="fn:Rao2021a">
+    <li id="fn:Rao2021a" role="doc-endnote">
       <p>P. Rao, Q. Peyron, S. Lilge, J. Burgner-Kahrs: How to Model TendonDriven Continuum Robots and Benchmark Modelling Performance. Frontiers in Robotics and AI, vol. 7, p. 223, 2021. doi: <a href="https://doi.org/10.3389/frobt.2020.630245">10.3389/frobt.2020.630245</a> <a href="#fnref:Rao2021a" class="reversefootnote" role="doc-backlink">&#8617;</a> <a href="#fnref:Rao2021a:1" class="reversefootnote" role="doc-backlink">&#8617;<sup>2</sup></a> <a href="#fnref:Rao2021a:2" class="reversefootnote" role="doc-backlink">&#8617;<sup>3</sup></a> <a href="#fnref:Rao2021a:3" class="reversefootnote" role="doc-backlink">&#8617;<sup>4</sup></a></p>
     </li>
-    <li id="fn:Webster2010">
+    <li id="fn:Webster2010" role="doc-endnote">
       <p>R. J. Webster and B. A. Jones: Design and kinematic modeling of constant curvature continuum robots: A review. International Journal of Robotics Research, vol. 29, no. 13, pp. 1661–1683, 2010. doi: <a href="https://doi.org/10.1177%2F0278364910368147">10.1177/0278364910368147</a> <a href="#fnref:Webster2010" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:Yuan2019">
+    <li id="fn:Yuan2019" role="doc-endnote">
       <p>H. Yuan, L. Zhou, W. Xu: A comprehensive static model of cable-driven multi-section continuum robots considering friction effect. Mechanism and Machine Theory, vol. 135, pp. 130–149, 2019. doi: <a href="https://doi.org/10.1016/j.mechmachtheory.2019.02.005">10.1016/j.mechmachtheory.2019.02.005</a> <a href="#fnref:Yuan2019" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:Rucker2011">
+    <li id="fn:Rucker2011" role="doc-endnote">
       <p>D. C. Rucker and R. J. Webster: Statics and dynamics of continuum robots with general tendon routing and external loading. IEEE Transactions on Robotics, vol. 27, no. 6, pp. 1033–1044, 2011. doi: <a href="https://doi.org/10.1109/TRO.2011.2160469">10.1109/TRO.2011.2160469</a> <a href="#fnref:Rucker2011" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
-    <li id="fn:Gao2017">
+    <li id="fn:Gao2017" role="doc-endnote">
       <p>A. Gao, Y. Zou, Z. Wang, H. Liu: A general friction model of discrete interactions for tendon actuated dexterous manipulators. Journal of Mechanisms and Robotics, vol. 9, no. 4, 2017. doi: <a href="https://doi.org/10.1115/1.4036719">10.1115/1.4036719</a> <a href="#fnref:Gao2017" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
@@ -601,8 +601,6 @@ neighbouring disks, as a Cosserat rod subject to tendon loads
 
 <div class="page__footer-follow">
   <ul class="social-icons">
-    
-      <li><strong>Follow:</strong></li>
     
 
     

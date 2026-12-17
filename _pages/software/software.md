@@ -8,7 +8,6 @@ feature_row1:
     url: /hands-on/2023/01/24/openCRVis.html
     btn_class: "btn--success"
 ---
-<!-- {% include feature_row id="feature_row1" type="left" %} -->
 
 <div style="display:flex; gap:1rem; align-items:flex-start; flex-wrap:wrap; margin-bottom:1rem;">
   <img src="/assets/images/openCRMuJoCo_logo_square.png"

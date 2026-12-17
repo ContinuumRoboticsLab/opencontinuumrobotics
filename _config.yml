@@ -43,10 +43,12 @@ date_format: "%Y-%m-%d"
 include: ["_pages"]
 
 # Build settings
-theme: minimal-mistakes-jekyll #minima
+# theme: minimal-mistakes-jekyll #minima
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "default" # "air", "aqua", "contrast", "dark", "default", "dirt", "neon", "mint", "plum", "sunrise"
 plugins:
   - jekyll-feed
+  - jekyll-include-cache
 locale: en-GB
 environment: production
 
