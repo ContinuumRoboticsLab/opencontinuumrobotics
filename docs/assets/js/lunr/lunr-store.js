@@ -244,4 +244,10 @@ var store = [{
         "tags": [],
         "url": "/research/2026/06/26/openCRMuJoCo.html",
         "teaser": "/assets/images/posts/research/mujoco/teaser.png"
+      },{
+        "title": "Introducing OpenTDCR",
+        "excerpt":"Despite considerable advances in continuum robotics, getting started with experimental research remains a challenge. Access to robot hardware that is easy to build, durable enough for everyday experimental use, and versatile enough to accommodate different research questions is still limited. Too often, researchers spend considerable time developing custom hardware before...","categories": ["research"],
+        "tags": [],
+        "url": "/research/2026/12/17/openTDCR.html",
+        "teaser": "/assets/images/openTDCR_wFranka_teaser.png"
       }]

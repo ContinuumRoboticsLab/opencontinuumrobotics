@@ -1,0 +1,542 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.0 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-GB" class="no-js">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Introducing OpenTDCR -</title>
+<meta name="description" content="Hardware designs and teleoperation tools developed for tendon-driven continuum robot experiments from the University of Toronto’s Continuum Robotics Laboratory.">
+
+
+  <meta name="author" content="Chengnan (Jimmy) Shentu">
+  
+  <meta property="article:author" content="Chengnan (Jimmy) Shentu">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="">
+<meta property="og:title" content="Introducing OpenTDCR">
+<meta property="og:url" content="https://www.opencontinuumrobotics.com/research/2026/12/17/openTDCR.html">
+
+
+  <meta property="og:description" content="Hardware designs and teleoperation tools developed for tendon-driven continuum robot experiments from the University of Toronto’s Continuum Robotics Laboratory.">
+
+
+
+  <meta property="og:image" content="https://www.opencontinuumrobotics.com/assets/images/openTDCR_wFranka_teaser.png">
+  
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2026-12-17T00:00:00-05:00">
+
+
+
+
+
+
+<link rel="canonical" href="https://www.opencontinuumrobotics.com/research/2026/12/17/openTDCR.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title=" Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.opencontinuumrobotics.com/assets/images/favicons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.opencontinuumrobotics.com/assets/images/favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.opencontinuumrobotics.com/assets/images/favicons/favicon-16x16.png">
+<link rel="manifest" href="https://www.opencontinuumrobotics.com/assets/images/favicons/site.webmanifest">
+<link rel="mask-icon" href="https://www.opencontinuumrobotics.com/assets/images/favicons/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="shortcut icon" href="https://www.opencontinuumrobotics.com/favicon.ico">
+<meta name="msapplication-TileColor" content="#2d89ef">
+<meta name="theme-color" content="#ffffff">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9L7XX6LPRC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9L7XX6LPRC');
+</script>
+  </head>
+
+  <body class="layout--single" dir="ltr">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+          <a class="site-logo" href="/"><img src="/assets/images/openCRProject_logo_header.png" alt=""></a>
+        
+        <a class="site-title" href="/">
+          
+          
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/software/"
+                
+                
+              >Software</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/hardware/"
+                
+                
+              >Hardware</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/blog/"
+                
+                
+              >Blog</a>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://www.opencontinuumrobotics.com/">
+        <img src="/assets/images/cjs_author.jpg" alt="Chengnan (Jimmy) Shentu" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://www.opencontinuumrobotics.com/" itemprop="url">Chengnan (Jimmy) Shentu</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>PhD Candidate. Computer Science.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">University of Toronto, Canada</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="mailto:cshentu@cs.toronto.edu" rel="nofollow noopener noreferrer me"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i><span class="label">Email</span></a></li>
+          
+        
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+        <li>
+          <a href="https://www.linkedin.com/in/chengnan-jimmy-shentu" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+            <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span class="label">LinkedIn</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Introducing OpenTDCR">
+    <meta itemprop="description" content="Hardware designs and teleoperation tools developed for tendon-driven continuum robot experiments from the University of Toronto’s Continuum Robotics Laboratory.">
+    <meta itemprop="datePublished" content="2026-12-17T00:00:00-05:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://www.opencontinuumrobotics.com/research/2026/12/17/openTDCR.html" itemprop="url">Introducing OpenTDCR
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-17T00:00:00-05:00">2026-12-17</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          3 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right ">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#designed-for-multi-segment-tendon-driven-continuum-robots">Designed for multi-segment tendon-driven continuum robots</a></li><li><a href="#getting-your-robot-up-and-running">Getting your robot up and running</a></li><li><a href="#from-our-lab-to-yours">From our lab to yours</a></li><li><a href="#build-adapt-and-share">Build, adapt, and share</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>Despite considerable advances in continuum robotics, getting started with experimental research remains a challenge. Access to robot hardware that is easy to build, durable enough for everyday experimental use, and versatile enough to accommodate different research questions is still limited. Too often, researchers spend considerable time developing custom hardware before they can begin addressing their actual research questions.
+Through the Open Continuum Robotics Project, we have been working to lower this barrier by openly sharing our knowledge, hardware designs, and software with the robotics community.</p>
+
+<p>In 2023, we released our <a href="/hands-on/2023/04/28/one-actuation-module.html">OpenCR Actuation Module</a> a modular building block for constructing different types of torque-controlled continuum robots. By combining individual actuation modules, researchers can realize a variety of continuum robot architectures.</p>
+
+<p>Over the past few years, much of our own research has focused on multi-segment tendon-driven continuum robots (TDCR). This has motivated us to take a different approach to hardware design, prioritizing ease of construction, durability, a compact form factor, and integration with other robotic systems.</p>
+
+<p>Today, we are excited to introduce <strong>OpenTDCR</strong>, our most versatile TDCR hardware design to date, a development spearheaded by myself (Chengnan Shentu, PhD Candidate in the <a href="https://crl.utm.utoronto.ca">Continuum Robotics Laboratory</a> at the University of Toronto).</p>
+
+<h2 id="designed-for-multi-segment-tendon-driven-continuum-robots">Designed for multi-segment tendon-driven continuum robots</h2>
+
+<p>With OpenTDCR, we set out to create an actuation platform that can serve a wide range of experimental research needs without requiring researchers to develop their own actuation hardware.</p>
+
+<p>Two aspects are central to the design:</p>
+<ul>
+  <li>We took inspiration from the <a href="https://www.orcahand.com">orca hand</a> actuation pack design and build a versatile and compact actuation pack for TDCR. The integrated design allows OpenTDCR to be operated as a standalone system or mounted onto a robotic manipulator.</li>
+  <li>OpenTDCR uses Dynamixel motors, allowing researchers to benefit from an established ecosystem of software libraries, communication interfaces, configuration tools, and community expertise.</li>
+</ul>
+
+<p>Together with 3D-printable components, these design choices aim to make OpenTDCR straightforward to build, operate, maintain, and adapt.</p>
+
+<p><img src="https://continuumroboticslab.github.io/OpenTDCR/assets/blog/opentdcr-motion.gif" alt="OpenTDCR actuation assembly with an animated, illustrative continuum backbone" /></p>
+
+<p><em>Actuation CAD from the supplied assembly, with illustrative backbone motion.</em></p>
+
+<h2 id="getting-your-robot-up-and-running">Getting your robot up and running</h2>
+
+<p>Building the mechanical system is only part of getting started with continuum robotics. Alongside the hardware designs, we are sharing Python-based software tools for configuring, calibrating, and operating multi-segment TDCRs.</p>
+
+<p>The release includes:</p>
+<ul>
+  <li>CAD files of 3D-printed components</li>
+  <li>Configurable tendon-space control accounting for tendon routing across multiple segments</li>
+  <li>Teleoperation using a keyboard or a wired DualSense game controller</li>
+  <li>Tendon calibration with support for different measurement systems. The workflow builds on <a href="https://doi.org/10.1109/ICRA55743.2025.11128689">our ICRA 2025 calibration paper</a>. Its sensor-independent implementation allows researchers to integrate their own measurement systems.</li>
+  <li>A hardware-free execution mode for exploring and adapting the software before connecting physical actuators and your own measurement sensor.</li>
+</ul>
+
+<h2 id="from-our-lab-to-yours">From our lab to yours</h2>
+
+<p>OpenTDCR has been shaped by the practical needs of our own robot experiments and complements <a href="https://continuumroboticslab.github.io/opencr-mujoco/">OpenCR-MuJoCo</a>, our simulation project. The hardware development behind this release supported our recent CoRL 2026 work on learning contact-rich manipulation with tendon-driven continuum robots.</p>
+
+<!-- Lab CMS: use this video player. The linked poster below is the portable GitHub fallback; retain one presentation when publishing the lab post. -->
+<video controls="" playsinline="" preload="none" poster="https://continuumroboticslab.github.io/OpenTDCR/assets/blog/tdcr-hardware.jpg" aria-label="Physical tendon-driven continuum robot performing a learned-policy cylinder manipulation experiment" style="width: 100%; height: auto;">
+  <source src="https://continuumroboticslab.github.io/opencr-mujoco/media/policies/all_rollouts_cylinder_task_blurred.mp4" type="video/mp4" />
+  <a href="https://continuumroboticslab.github.io/opencr-mujoco/media/policies/all_rollouts_cylinder_task_blurred.mp4">Watch the physical TDCR experiment video.</a>
+</video>
+
+<p><em>Physical TDCR in the companion OpenCR-MuJoCo learned-policy experiment.</em></p>
+
+<h2 id="build-adapt-and-share">Build, adapt, and share</h2>
+
+<p>With OpenTDCR, we are expanding the hardware resources available through the Open Continuum Robotics Project. Our ambition remains the same: to enable researchers worldwide to spend less time developing experimental infrastructure and more time advancing continuum robotics.</p>
+
+<p>Whether you are building your first tendon-driven continuum robot or are an experienced continuum robotics researcher looking for a versatile experimental platform, we hope OpenTDCR will be a valuable addition to your lab.</p>
+
+<p>We are excited to see what you will build with it! <a href="mailto:opencrproject@cs.toronto.edu">Share your robots and feedback with us!</a></p>
+
+<p><a href="https://continuumroboticslab.github.io/OpenTDCR/" class="btn btn--success">Project page</a>
+<a href="https://github.com/ContinuumRoboticsLab/OpenTDCR" class="btn btn--danger">GitHub</a></p>
+
+<hr />
+<p>Acknowledgements: Chengnan Shentu, Kyum Lee, Puspita Triana Dewi, and Jessica Burgner-Kahrs.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#research" class="page__taxonomy-item p-category" rel="tag">research</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-12-17T00:00:00-05:00">2026-12-17</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?text=Introducing+OpenTDCR%20https%3A%2F%2Fwww.opencontinuumrobotics.com%2Fresearch%2F2026%2F12%2F17%2FopenTDCR.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.opencontinuumrobotics.com%2Fresearch%2F2026%2F12%2F17%2FopenTDCR.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.opencontinuumrobotics.com/research/2026/12/17/openTDCR.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Introducing+OpenTDCR%20https%3A%2F%2Fwww.opencontinuumrobotics.com%2Fresearch%2F2026%2F12%2F17%2FopenTDCR.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/research/2026/06/26/openCRMuJoCo.html" class="pagination--pager" title="Introducing OpenCR-MuJoCo">Previous</a>
+    
+    
+      <a href="#" class="pagination--pager disabled">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/ContinuumRoboticsLab" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://www.opencontinuumrobotics.com"></a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+
+  <script type="text/javascript" id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+  </script>
+  </body>
+</html>
